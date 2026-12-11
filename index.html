@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartesius | Non-profit think tank</title>
+<meta name="description" content="Cartesius is an independent, non-profit think tank based in Paris and Abu Dhabi, developing science-based strategies for long-term prosperity.">
+<meta property="og:title" content="Cartesius | Non-profit think tank"><meta property="og:description" content="Cartesius is an independent, non-profit think tank based in Paris and Abu Dhabi, developing science-based strategies for long-term prosperity.">
+<meta property="og:image" content="https://cartesius.fr/hero.jpg"><meta property="og:url" content="https://cartesius.fr/">
+<link rel="canonical" href="https://cartesius.fr/"><link rel="icon" href="logo.png">
+<style>body{margin:0;background:#002654}</style>
+</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+.cx{--navy:#002654;--navy-d:#001A3B;--cyan:#2BA8E0;--cyan-l:#8FD3F2;--sky:#EDF7FC;--paper:#F7F5F0;--ink:#121A26;--body:#4B5563;--mute:#6B7280;--rule:#DCD8CE;--rule-c:#D9E6EF;
+  --serif:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;
+  --sans:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-family:var(--sans);color:var(--ink) !important;background:#fff !important;line-height:1.65;font-size:16px;
+  -webkit-font-smoothing:antialiased;width:100%;overflow-x:clip}
+.cx *{box-sizing:border-box}
+.cx a{color:inherit !important;text-decoration:none}
+.cx p{margin:0}
+.cx ul,.cx ol{margin:0;padding:0;list-style:none}
+.cx .w{max-width:1200px;margin:0 auto;padding:0 40px}
+@media(max-width:640px){.cx .w{padding:0 22px}}
+.cx h1,.cx h2,.cx h3{font-family:var(--serif) !important;font-weight:500;margin:0;color:var(--navy) !important;letter-spacing:-.01em;line-height:1.08;text-wrap:balance}
+.cx em{font-style:italic}
+.cx h1,.cx h2,.cx h3,.cx blockquote,.cx .addr,.cx .shead .num b,.cx .rn,.cx .no{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.cx .eyebrow{display:block;font-family:var(--sans) !important;font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan) !important}
+.cx [id]{scroll-margin-top:84px}
+html:has(.cx){scroll-behavior:smooth}
+
+/* buttons */
+.cx .btn{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  padding:17px 28px;border:1px solid transparent;transition:background .25s,color .25s,border-color .25s}
+.cx .btn svg{width:16px;height:10px;transition:transform .25s}
+.cx .btn:hover svg{transform:translateX(4px)}
+.cx .btn.solid{background:var(--cyan) !important;color:#fff !important;border-color:var(--cyan)}
+.cx .btn.solid:hover{background:#fff !important;color:var(--navy) !important;border-color:#fff}
+.cx .btn.ghost{border-color:rgba(255,255,255,.45);color:#fff !important}
+.cx .btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08) !important}
+.cx .link{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--navy) !important;border-bottom:1px solid var(--cyan);padding-bottom:6px}
+
+/* top bar */
+.cx .top{position:sticky;top:0;z-index:60;background:var(--navy) !important;border-bottom:1px solid rgba(255,255,255,.09)}
+.cx .top .w{display:flex;align-items:center;gap:40px;height:78px}
+.cx .brand{display:inline-flex;align-items:center;gap:14px}
+.cx .brand .mk{position:relative;flex:0 0 46px;width:46px;height:44px;overflow:hidden}
+.cx .brand .mk img{position:absolute;height:61px;width:auto;max-width:none;left:-17px;top:-5px;display:block}
+.cx .brand .wm{font-family:var(--serif) !important;font-size:21px;font-weight:600;letter-spacing:.24em;line-height:1;color:#fff !important;padding-top:3px}
+.cx .nav{display:flex;gap:34px;margin-left:auto}
+.cx .nav a{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72) !important;transition:color .2s;position:relative;padding:6px 0}
+.cx .nav a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.cx .nav a:hover{color:#fff !important}
+.cx .nav a:hover:after{transform:scaleX(1)}
+.cx .top .btn{padding:11px 20px;font-size:11px;border-color:rgba(255,255,255,.6);color:#fff !important}
+.cx .top .btn:hover{background:#fff !important;color:var(--navy) !important}
+@media(max-width:960px){.cx .nav{display:none}.cx .top .btn{margin-left:auto}}
+@media(max-width:480px){.cx .hero .cta .btn{flex:1 1 100%;justify-content:center}}
+@media(max-width:420px){.cx .hero .eyebrow{font-size:10.5px;letter-spacing:.13em;gap:10px}.cx .hero .eyebrow:before{display:none}.cx .principle .in .by{letter-spacing:.1em;font-size:10.5px;gap:12px}.cx .principle .in .by:before{width:22px}.cx .brand .wm{font-size:18px;letter-spacing:.2em}.cx .top .btn{padding:10px 14px;letter-spacing:.12em}}
+
+/* hero */
+.cx .hero{position:relative;overflow:hidden;color:#fff !important;padding:150px 0 0;
+  background:linear-gradient(90deg,rgba(0,26,59,.96) 0%,rgba(0,38,84,.86) 42%,rgba(0,38,84,.55) 100%),url("hero.jpg") center 45%/cover no-repeat;background-color:var(--navy) !important}
+.cx .hero:after{content:"";position:absolute;inset:auto 0 0 0;height:140px;background:linear-gradient(180deg,rgba(0,26,59,0),rgba(0,26,59,.55));pointer-events:none}
+.cx .hero .plane{position:absolute;right:-60px;top:40px;width:min(620px,52vw);height:auto;opacity:.9;pointer-events:none}
+.cx .plane .g{stroke:rgba(255,255,255,.07);stroke-width:1}
+.cx .plane .ax{stroke:rgba(255,255,255,.35);stroke-width:1}
+.cx .plane .cv{fill:none;stroke:var(--cyan);stroke-width:1.5}
+.cx .plane .pt{fill:var(--cyan)}
+.cx .plane .ring{fill:none;stroke:rgba(43,168,224,.5);stroke-width:1}
+.cx .plane .dash{stroke:rgba(255,255,255,.4);stroke-width:1;stroke-dasharray:3 5}
+.cx .plane .lb{fill:rgba(255,255,255,.75);font:italic 22px var(--serif)}
+.cx .hero .w{position:relative;z-index:2}
+.cx .hero .eyebrow{color:var(--cyan-l) !important;margin-bottom:30px;display:flex;align-items:center;gap:14px}
+.cx .hero .eyebrow:before{content:"";width:36px;height:1px;background:var(--cyan-l)}
+.cx .hero h1{color:#fff !important;font-size:clamp(44px,6.6vw,92px);line-height:1.02;font-weight:500;max-width:13ch;letter-spacing:-.015em}
+.cx .hero h1 em{color:var(--cyan-l) !important;font-weight:400}
+.cx .hero .lede{margin:34px 0 46px;max-width:54ch;font-size:clamp(17px,1.4vw,19px);line-height:1.7;color:rgba(255,255,255,.84) !important;font-weight:300}
+.cx .hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.cx .facts{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);margin-top:110px;border-top:1px solid rgba(255,255,255,.2)}
+.cx .facts div{padding:26px 28px 34px 0;font-size:14px;line-height:1.55;color:rgba(255,255,255,.7) !important}
+.cx .facts div+div{padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
+.cx .facts b{display:block;font-family:var(--serif);font-size:23px;font-weight:500;color:#fff !important;margin-bottom:4px;letter-spacing:0}
+@media(max-width:760px){.cx .hero{padding-top:96px}.cx .hero .plane{opacity:.45;width:420px;right:-160px;top:10px}
+  .cx .facts{grid-template-columns:1fr;margin-top:72px}.cx .facts div,.cx .facts div+div{padding:20px 0;border-left:0}
+  .cx .facts div+div{border-top:1px solid rgba(255,255,255,.12)}}
+
+/* section scaffolding */
+.cx .sec{padding:128px 0}
+@media(max-width:760px){.cx .sec{padding:80px 0}}
+.cx .paper{background:var(--paper) !important}
+.cx .sky{background:var(--sky) !important}
+.cx .shead{display:grid;grid-template-columns:minmax(180px,1fr) 3fr;gap:48px;align-items:start;margin-bottom:72px}
+.cx .shead .num{display:flex;align-items:baseline;gap:14px;padding-top:12px;border-top:1px solid var(--navy)}
+.cx .shead .num b{font-family:var(--serif);font-size:22px;font-weight:500;font-style:italic;color:var(--navy) !important}
+.cx .shead .num span{font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--navy) !important}
+.cx .shead h2{font-size:clamp(34px,4.2vw,58px);max-width:20ch}
+.cx .shead p{margin-top:24px;font-size:18px;line-height:1.7;color:var(--body) !important;max-width:60ch}
+@media(max-width:860px){.cx .shead{grid-template-columns:1fr;gap:24px;margin-bottom:48px}.cx .shead .num{max-width:220px}}
+
+/* principle */
+.cx .principle{background:var(--paper) !important;padding:120px 0;position:relative;overflow:hidden}
+.cx .principle .in{display:grid;grid-template-columns:minmax(180px,1fr) 3fr;gap:48px}
+.cx .principle .mark{font-family:var(--serif);font-size:200px;line-height:.7;color:var(--cyan) !important;opacity:.9;font-weight:400}
+.cx .principle blockquote{margin:0;font-family:var(--serif);font-size:clamp(28px,3.3vw,44px);line-height:1.3;font-weight:400;color:var(--navy) !important;max-width:31ch;text-wrap:pretty}
+.cx .principle blockquote em{color:var(--cyan) !important}
+.cx .principle .by{margin-top:36px;display:flex;align-items:center;gap:16px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mute) !important}
+.cx .principle .by:before{content:"";width:36px;height:1px;background:var(--mute)}
+@media(max-width:860px){.cx .principle{padding:80px 0}.cx .principle .in{grid-template-columns:1fr;gap:0}.cx .principle .mark{font-size:120px;margin-bottom:-10px}}
+
+/* about */
+.cx .about .body{display:grid;grid-template-columns:minmax(180px,1fr) 3fr;gap:48px}
+.cx .about .cols2{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cx .about .cols2 p{font-size:17px;line-height:1.75;color:var(--body) !important}
+.cx .about .ledger{margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule)}
+.cx .about .ledger div{padding:26px 24px 0 0}
+.cx .about .ledger div+div{padding-left:24px;border-left:1px solid var(--rule)}
+.cx .about .ledger b{display:block;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan) !important;margin-bottom:8px}
+.cx .about .ledger span{font-family:var(--serif);font-size:22px;line-height:1.3;color:var(--navy) !important}
+@media(max-width:860px){.cx .about .body{grid-template-columns:1fr;gap:0}.cx .about .body>.sp{display:none}
+  .cx .about .cols2{grid-template-columns:1fr;gap:20px}
+  .cx .about .ledger{grid-template-columns:1fr}.cx .about .ledger div,.cx .about .ledger div+div{padding:20px 0;border-left:0}
+  .cx .about .ledger div+div{border-top:1px solid var(--rule)}}
+
+/* approach */
+.cx .steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--navy)}
+.cx .steps li{padding:40px 40px 8px 0;position:relative}
+.cx .steps li+li{padding-left:40px;border-left:1px solid var(--rule-c)}
+.cx .steps .rn{font-family:var(--serif);font-size:56px;line-height:1;font-style:italic;color:var(--cyan) !important;font-weight:400}
+.cx .steps h3{font-size:30px;margin:22px 0 14px;line-height:1.15}
+.cx .steps p{font-size:16px;line-height:1.7;color:var(--body) !important}
+.cx .align{margin-top:72px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 40px;padding:28px 0;border-top:1px solid var(--rule-c);border-bottom:1px solid var(--rule-c)}
+.cx .align b{font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--navy) !important}
+.cx .align span{font-family:var(--serif);font-size:21px;color:var(--navy) !important;display:flex;align-items:center;gap:12px}
+.cx .align span:before{content:"";width:7px;height:7px;background:var(--cyan);transform:rotate(45deg)}
+@media(max-width:860px){.cx .steps{grid-template-columns:1fr}.cx .steps li,.cx .steps li+li{padding:32px 0 28px;border-left:0}
+  .cx .steps li+li{border-top:1px solid var(--rule-c)}}
+
+/* work */
+.cx .work .pubs{display:grid;gap:40px}
+.cx .pub{display:grid;grid-template-columns:5fr 6fr;background:#fff !important;border:1px solid var(--rule);transition:box-shadow .3s,transform .3s}
+.cx .pub:hover{box-shadow:0 24px 60px -30px rgba(0,38,84,.35)}
+.cx .pub.rev{grid-template-columns:6fr 5fr}
+.cx .pub.rev .cover{order:2}
+.cx .cover{position:relative;background-color:var(--navy) !important;min-height:420px;overflow:hidden;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:24px 24px;background-position:center}
+.cx .cover svg{position:absolute;inset:64px 32px 72px;width:calc(100% - 64px);height:calc(100% - 136px)}
+.cx .cover .g{stroke:rgba(255,255,255,.06);stroke-width:1}
+.cx .cover .base{stroke:rgba(255,255,255,.4);stroke-width:1}
+.cx .cover .ly{stroke:var(--cyan);stroke-width:2.4;stroke-linecap:round}
+.cx .cover .nz{fill:#fff}
+.cx .cover .rail{stroke:rgba(255,255,255,.5);stroke-width:1}
+.cx .cover .mx{fill:none;stroke:rgba(255,255,255,.55);stroke-width:1}
+.cx .cover .eq{fill:rgba(43,168,224,.22);stroke:var(--cyan);stroke-width:1.5}
+.cx .cover .pt{fill:var(--cyan)}
+.cx .cover .pd{fill:none;stroke:rgba(255,255,255,.55);stroke-width:1}
+.cx .cover .arc{fill:none;stroke:rgba(255,255,255,.45);stroke-width:1;stroke-dasharray:3 5}
+.cx .cover .lb{fill:rgba(255,255,255,.6);font:600 9px var(--sans);letter-spacing:.2em}
+.cx .cover .tag{position:absolute;left:28px;top:26px;z-index:2;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75) !important}
+.cx .cover .no{position:absolute;left:28px;bottom:18px;z-index:2;font-family:var(--serif);font-style:italic;font-size:64px;line-height:1;color:#fff !important}
+.cx .pub .txt{padding:56px 56px 52px;display:flex;flex-direction:column}
+.cx .pub .txt .eyebrow{margin-bottom:20px}
+.cx .pub h3{font-size:clamp(30px,3vw,42px);line-height:1.1;margin-bottom:22px}
+.cx .pub .txt p{font-size:16.5px;line-height:1.75;color:var(--body) !important}
+.cx .pub .txt p+p{margin-top:14px}
+.cx .pub .themes{margin-top:auto;padding-top:34px;display:flex;flex-wrap:wrap;gap:8px}
+.cx .pub .themes{gap:12px 26px;border-top:1px solid var(--rule);margin-top:auto;padding-top:22px}
+.cx .pub .txt>p:last-of-type{margin-bottom:34px}
+.cx .pub .themes li{display:flex;align-items:center;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--navy) !important;white-space:nowrap}
+.cx .pub .themes li:before{content:"";flex:0 0 5px;width:5px;height:5px;margin-right:10px;background:var(--cyan);transform:rotate(45deg)}
+@media(max-width:900px){.cx .pub,.cx .pub.rev{grid-template-columns:1fr}.cx .pub.rev .cover{order:0}.cx .cover{min-height:300px}
+  .cx .pub .txt{padding:36px 26px 34px}}
+
+/* focus */
+.cx .areas{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--navy)}
+.cx .areas li{padding:34px 28px 36px 0}
+.cx .areas li+li{padding-left:28px;border-left:1px solid var(--rule)}
+.cx .areas .ic{display:block;width:34px;height:34px;margin-bottom:22px}
+.cx .areas .ic *{fill:none;stroke:var(--cyan);stroke-width:1.4}
+.cx .areas h3{font-size:25px;line-height:1.15;margin-bottom:12px}
+.cx .areas p{font-size:15px;line-height:1.7;color:var(--body) !important}
+@media(max-width:1000px){.cx .areas{grid-template-columns:1fr 1fr}.cx .areas li:nth-child(3){padding-left:0;border-left:0}
+  .cx .areas li:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media(max-width:560px){.cx .areas{grid-template-columns:1fr}.cx .areas li,.cx .areas li+li{padding:28px 0;border-left:0}
+  .cx .areas li+li{border-top:1px solid var(--rule)}}
+
+.cx .sdgwrap{margin-top:96px;display:grid;grid-template-columns:minmax(180px,1fr) 3fr;gap:48px}
+.cx .sdgwrap h3{font-size:30px;line-height:1.15}
+.cx .sdgwrap .note{margin-top:14px;font-size:14.5px;line-height:1.65;color:var(--body) !important}
+.cx .band{display:flex;height:4px;margin-top:28px;max-width:240px}
+.cx .band i{flex:1}
+.cx .sdgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px}
+.cx .sdgs li{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:14.5px;line-height:1.35;color:var(--ink) !important;
+  hyphens:manual;-webkit-hyphens:manual;word-break:normal;overflow-wrap:normal}
+.cx .sdgs i{flex:0 0 30px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12.5px;font-weight:700;color:#fff !important}
+@media(max-width:1000px){.cx .sdgwrap{grid-template-columns:1fr;gap:32px}.cx .sdgs{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cx .sdgs{grid-template-columns:1fr}}
+
+/* contact */
+.cx .contact{background:var(--navy) !important;color:#fff !important;padding:128px 0 0;position:relative;overflow:hidden}
+.cx .contact:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:48px 48px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 100%);mask-image:linear-gradient(90deg,transparent 30%,#000 100%);pointer-events:none}
+.cx .contact .w{position:relative}
+.cx .contact .grid{display:grid;grid-template-columns:6fr 5fr;gap:72px;align-items:end}
+.cx .contact .eyebrow{color:var(--cyan-l) !important;margin-bottom:26px}
+.cx .contact h2{color:#fff !important;font-size:clamp(40px,5vw,72px);line-height:1.04;max-width:14ch}
+.cx .contact h2 em{color:var(--cyan-l) !important}
+.cx .contact .lede{color:rgba(255,255,255,.78) !important;font-size:18px;line-height:1.7;margin:28px 0 40px;max-width:46ch;font-weight:300}
+.cx .addr{display:grid;border-top:1px solid rgba(255,255,255,.2)}
+.cx .addr>div{padding:24px 0;border-bottom:1px solid rgba(255,255,255,.14);display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:baseline}
+.cx .addr b{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan-l) !important}
+.cx .addr span,.cx .addr a{font-family:var(--serif);font-size:23px;line-height:1.35;color:#fff !important}
+.cx .addr a{justify-self:start;border-bottom:1px solid rgba(43,168,224,.6);transition:color .2s}
+.cx .addr a:hover{color:var(--cyan-l) !important}
+@media(max-width:900px){.cx .contact{padding-top:84px}.cx .contact .grid{grid-template-columns:1fr;gap:48px}}
+@media(max-width:480px){.cx .addr>div{grid-template-columns:1fr;gap:6px}.cx .addr span,.cx .addr a{font-size:21px}}
+.cx .foot{margin-top:110px;padding:30px 0 34px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;
+  font-size:13px;color:rgba(255,255,255,.55) !important}
+.cx .foot nav{display:flex;gap:28px;flex-wrap:wrap}
+.cx .foot a{color:rgba(255,255,255,.75) !important;transition:color .2s}
+.cx .foot a:hover{color:#fff !important}
+@media(max-width:900px){.cx .foot{margin-top:72px}}
+
+/* Squarespace: let this block own the page */
+body:has(.cx) #header,body:has(.cx) #footer-sections,body:has(.cx) .page-section:not(:has(.cx)){display:none !important}
+section:has(.cx),.page-section:has(.cx),.content-wrapper:has(.cx),.content:has(.cx),.sqs-layout:has(.cx),
+.sqs-row:has(.cx),.sqs-block:has(.cx),.sqs-block-content:has(.cx),.sqs-block-code:has(.cx){
+  padding:0 !important;margin:0 !important;max-width:none !important;min-height:0 !important}
+.fluid-engine:has(.cx){grid-template-rows:auto !important;row-gap:0 !important}
+.fe-block:has(.cx){grid-row:auto !important;grid-column:1 / -1 !important;height:auto !important}
+</style>
+<div class="cx">
+<header class="top"><div class="w">
+  <a class="brand" href="#top" aria-label="Cartesius, back to top"><span class="mk"><img src="logo.png" alt=""></span><span class="wm">CARTESIUS</span></a>
+  <nav class="nav" aria-label="Main"><a href="#about">About</a><a href="#approach">Approach</a><a href="#work">Our work</a><a href="#focus">Focus</a></nav>
+  <a class="btn" href="#contact">Contact</a>
+</div></header>
+
+<section class="hero" id="top">
+  <svg class="plane" viewBox="0 0 600 600" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><line x1="0" y1="0" x2="0" y2="600" class="g"/><line x1="0" y1="0" x2="600" y2="0" class="g"/><line x1="40" y1="0" x2="40" y2="600" class="g"/><line x1="0" y1="40" x2="600" y2="40" class="g"/><line x1="80" y1="0" x2="80" y2="600" class="g"/><line x1="0" y1="80" x2="600" y2="80" class="g"/><line x1="120" y1="0" x2="120" y2="600" class="g"/><line x1="0" y1="120" x2="600" y2="120" class="g"/><line x1="160" y1="0" x2="160" y2="600" class="g"/><line x1="0" y1="160" x2="600" y2="160" class="g"/><line x1="200" y1="0" x2="200" y2="600" class="g"/><line x1="0" y1="200" x2="600" y2="200" class="g"/><line x1="240" y1="0" x2="240" y2="600" class="g"/><line x1="0" y1="240" x2="600" y2="240" class="g"/><line x1="280" y1="0" x2="280" y2="600" class="g"/><line x1="0" y1="280" x2="600" y2="280" class="g"/><line x1="320" y1="0" x2="320" y2="600" class="g"/><line x1="0" y1="320" x2="600" y2="320" class="g"/><line x1="360" y1="0" x2="360" y2="600" class="g"/><line x1="0" y1="360" x2="600" y2="360" class="g"/><line x1="400" y1="0" x2="400" y2="600" class="g"/><line x1="0" y1="400" x2="600" y2="400" class="g"/><line x1="440" y1="0" x2="440" y2="600" class="g"/><line x1="0" y1="440" x2="600" y2="440" class="g"/><line x1="480" y1="0" x2="480" y2="600" class="g"/><line x1="0" y1="480" x2="600" y2="480" class="g"/><line x1="520" y1="0" x2="520" y2="600" class="g"/><line x1="0" y1="520" x2="600" y2="520" class="g"/><line x1="560" y1="0" x2="560" y2="600" class="g"/><line x1="0" y1="560" x2="600" y2="560" class="g"/><line x1="600" y1="0" x2="600" y2="600" class="g"/><line x1="0" y1="600" x2="600" y2="600" class="g"/><line x1="0" y1="400" x2="600" y2="400" class="ax"/><line x1="160" y1="0" x2="160" y2="600" class="ax"/><line x1="0" y1="396" x2="0" y2="404" class="ax"/><line x1="156" y1="0" x2="164" y2="0" class="ax"/><line x1="40" y1="396" x2="40" y2="404" class="ax"/><line x1="156" y1="40" x2="164" y2="40" class="ax"/><line x1="80" y1="396" x2="80" y2="404" class="ax"/><line x1="156" y1="80" x2="164" y2="80" class="ax"/><line x1="120" y1="396" x2="120" y2="404" class="ax"/><line x1="156" y1="120" x2="164" y2="120" class="ax"/><line x1="160" y1="396" x2="160" y2="404" class="ax"/><line x1="156" y1="160" x2="164" y2="160" class="ax"/><line x1="200" y1="396" x2="200" y2="404" class="ax"/><line x1="156" y1="200" x2="164" y2="200" class="ax"/><line x1="240" y1="396" x2="240" y2="404" class="ax"/><line x1="156" y1="240" x2="164" y2="240" class="ax"/><line x1="280" y1="396" x2="280" y2="404" class="ax"/><line x1="156" y1="280" x2="164" y2="280" class="ax"/><line x1="320" y1="396" x2="320" y2="404" class="ax"/><line x1="156" y1="320" x2="164" y2="320" class="ax"/><line x1="360" y1="396" x2="360" y2="404" class="ax"/><line x1="156" y1="360" x2="164" y2="360" class="ax"/><line x1="400" y1="396" x2="400" y2="404" class="ax"/><line x1="156" y1="400" x2="164" y2="400" class="ax"/><line x1="440" y1="396" x2="440" y2="404" class="ax"/><line x1="156" y1="440" x2="164" y2="440" class="ax"/><line x1="480" y1="396" x2="480" y2="404" class="ax"/><line x1="156" y1="480" x2="164" y2="480" class="ax"/><line x1="520" y1="396" x2="520" y2="404" class="ax"/><line x1="156" y1="520" x2="164" y2="520" class="ax"/><line x1="560" y1="396" x2="560" y2="404" class="ax"/><line x1="156" y1="560" x2="164" y2="560" class="ax"/><line x1="600" y1="396" x2="600" y2="404" class="ax"/><line x1="156" y1="600" x2="164" y2="600" class="ax"/><polyline points="160,400.0 168,379.9 176,363.0 184,348.3 192,335.3 200,323.8 208,313.3 216,303.7 224,294.9 232,286.7 240,279.2 248,272.1 256,265.4 264,259.1 272,253.1 280,247.5 288,242.1 296,237.0 304,232.1 312,227.5 320,223.0 328,218.6 336,214.5 344,210.5 352,206.6 360,202.9 368,199.3 376,195.8 384,192.4 392,189.1 400,185.9 408,182.9 416,179.8 424,176.9 432,174.0 440,171.3 448,168.5 456,165.9 464,163.3 472,160.8 480,158.3 488,155.9 496,153.5 504,151.2 512,148.9 520,146.7 528,144.5 536,142.4 544,140.3 552,138.2 560,136.2 568,134.2 576,132.3 584,130.4 592,128.5 600,126.7" class="cv"/><circle cx="440" cy="174" r="5" class="pt"/><circle cx="440" cy="174" r="14" class="ring"/><line x1="440" y1="174" x2="440" y2="400" class="dash"/><line x1="160" y1="174" x2="440" y2="174" class="dash"/><text x="456" y="166" class="lb">(x, y)</text></svg>
+  <div class="w">
+    <span class="eyebrow">Non-profit think tank &middot; Paris and Abu Dhabi</span>
+    <h1>Reason in service of <em>lasting prosperity</em></h1>
+    <p class="lede">Cartesius is an independent, non-profit think tank. We develop science&#8209;based strategies that help public and private decision makers build long-term prosperity.</p>
+    <div class="cta"><a class="btn solid" href="#work">Our work <svg viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a><a class="btn ghost" href="#approach">Our approach</a></div>
+    <div class="facts">
+      <div><b>Independent</b>A non-profit association</div>
+      <div><b>Evidence-led</b>Science-based strategy</div>
+      <div><b>International</b>Paris and Abu Dhabi</div>
+    </div>
+  </div>
+</section>
+
+<section class="principle"><div class="w"><div class="in">
+  <div class="mark" aria-hidden="true">&ldquo;</div>
+  <div>
+    <blockquote>Our name honours Ren&eacute; Descartes, <em>Renatus Cartesius</em>, who held that true knowledge comes through the application of reason. We bring that same discipline to the questions that shape <span style="white-space:nowrap">long-term</span> national prosperity.</blockquote>
+    <div class="by">The principle behind our name</div>
+  </div>
+</div></div></section>
+
+<section class="sec about" id="about"><div class="w">
+  <div class="shead"><div class="num"><b>01</b><span>About</span></div><div><h2>Strategy for a more sustainable and prosperous world</h2></div></div>
+  <div class="body"><div class="sp"></div><div>
+    <div class="cols2">
+      <p>Cartesius brings together strategy professionals in a non-profit think tank. We work with governments, public institutions, companies and investors on the long-term questions that matter most to a nation&rsquo;s prosperity.</p>
+      <p>Based in Paris and Abu Dhabi, we focus on sustainable development and impact investment, and we make the reasoning behind every recommendation clear, so that decision makers can act on it with confidence.</p>
+    </div>
+    <div class="ledger">
+      <div><b>Who we are</b><span>An independent, non-profit think tank</span></div>
+      <div><b>Who we serve</b><span>Public and private decision makers</span></div>
+      <div><b>What we aim for</b><span>Long-term national prosperity</span></div>
+    </div>
+  </div></div>
+</div></section>
+
+<section class="sec sky" id="approach"><div class="w">
+  <div class="shead"><div class="num"><b>02</b><span>Approach</span></div><div><h2>Evidence first, then a clear recommendation</h2><p>Every strategy starts from evidence and rigorous analysis, and aims for outcomes that last. Our work is aligned with the UN Sustainable Development Goals and ESG principles.</p></div></div>
+  <ol class="steps">
+    <li><span class="rn">i.</span><h3>Start from the evidence</h3><p>Data, research and sound sources come before any opinion. Assumptions are stated openly, so that they can be tested.</p></li>
+    <li><span class="rn">ii.</span><h3>Reason to a decision</h3><p>Options are weighed on impact, cost and feasibility, and the reasoning that leads to the recommendation is set out in full.</p></li>
+    <li><span class="rn">iii.</span><h3>Build for the long term</h3><p>Strategies are designed to deliver lasting prosperity, with clear milestones that show whether they are working.</p></li>
+  </ol>
+  <div class="align"><b>Aligned with</b><span>UN Sustainable Development Goals</span><span>ESG principles</span><span>Impact investment</span></div>
+</div></section>
+
+<section class="sec paper work" id="work"><div class="w">
+  <div class="shead"><div class="num"><b>03</b><span>Our work</span></div><div><h2>Selected strategies</h2><p>Two examples of the strategies Cartesius has proposed for France, each addressing a question of national importance.</p></div></div>
+  <div class="pubs">
+    <article class="pub">
+      <div class="cover"><span class="tag">Strategy &middot; France</span><svg viewBox="70 50 260 210" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><line x1="60" y1="250" x2="340" y2="250" class="base"/><line x1="145.6" y1="246.0" x2="254.4" y2="246.0" class="ly" style="opacity:1.00"/><line x1="142.1" y1="239.6" x2="257.9" y2="239.6" class="ly" style="opacity:0.97"/><line x1="138.8" y1="233.2" x2="261.2" y2="233.2" class="ly" style="opacity:0.95"/><line x1="135.8" y1="226.8" x2="264.2" y2="226.8" class="ly" style="opacity:0.92"/><line x1="133.0" y1="220.4" x2="267.0" y2="220.4" class="ly" style="opacity:0.90"/><line x1="130.5" y1="214.0" x2="269.5" y2="214.0" class="ly" style="opacity:0.87"/><line x1="128.4" y1="207.6" x2="271.6" y2="207.6" class="ly" style="opacity:0.84"/><line x1="126.7" y1="201.2" x2="273.3" y2="201.2" class="ly" style="opacity:0.82"/><line x1="125.4" y1="194.8" x2="274.6" y2="194.8" class="ly" style="opacity:0.79"/><line x1="124.6" y1="188.4" x2="275.4" y2="188.4" class="ly" style="opacity:0.77"/><line x1="124.3" y1="182.0" x2="275.7" y2="182.0" class="ly" style="opacity:0.74"/><line x1="124.4" y1="175.6" x2="275.6" y2="175.6" class="ly" style="opacity:0.71"/><line x1="125.0" y1="169.2" x2="275.0" y2="169.2" class="ly" style="opacity:0.69"/><line x1="126.1" y1="162.8" x2="273.9" y2="162.8" class="ly" style="opacity:0.66"/><line x1="127.7" y1="156.4" x2="272.3" y2="156.4" class="ly" style="opacity:0.64"/><line x1="129.7" y1="150.0" x2="270.3" y2="150.0" class="ly" style="opacity:0.61"/><line x1="132.1" y1="143.6" x2="267.9" y2="143.6" class="ly" style="opacity:0.58"/><line x1="135.0" y1="137.2" x2="265.0" y2="137.2" class="ly" style="opacity:0.56"/><line x1="138.2" y1="130.8" x2="261.8" y2="130.8" class="ly" style="opacity:0.53"/><line x1="141.8" y1="124.4" x2="258.2" y2="124.4" class="ly" style="opacity:0.51"/><line x1="145.6" y1="118.0" x2="254.4" y2="118.0" class="ly" style="opacity:0.48"/><line x1="149.6" y1="111.6" x2="250.4" y2="111.6" class="ly" style="opacity:0.45"/><line x1="153.9" y1="105.2" x2="246.1" y2="105.2" class="ly" style="opacity:0.43"/><line x1="158.3" y1="98.8" x2="241.7" y2="98.8" class="ly" style="opacity:0.40"/><line x1="162.7" y1="92.4" x2="237.3" y2="92.4" class="ly" style="opacity:0.38"/><line x1="167.2" y1="86.0" x2="232.8" y2="86.0" class="ly" style="opacity:1.00"/><path d="M188 52.0 h24 l-12 22 z" class="nz"/><line x1="120" y1="50.0" x2="280" y2="50.0" class="rail"/></svg><span class="no">I</span></div>
+      <div class="txt">
+        <span class="eyebrow">Industry and economy</span>
+        <h3>Additive manufacturing as a lever for French industry</h3>
+        <p>A strategy proposed for France during a period of economic difficulty, examining how 3D printing can help rebuild industrial capacity at home.</p>
+        <p>It considers how additive manufacturing can support reindustrialisation, make local supply chains more resilient, strengthen the competitiveness of French manufacturers and develop the skills the transition requires.</p>
+        <ul class="themes"><li>Reindustrialisation</li><li>Resilient supply chains</li><li>Competitiveness</li><li>Skills</li></ul>
+      </div>
+    </article>
+    <article class="pub rev">
+      <div class="cover"><span class="tag">Strategy &middot; France</span><svg viewBox="90 30 220 220" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><rect x="110" y="60" width="180" height="180" class="mx"/><line x1="200" y1="60" x2="200" y2="240" class="mx"/><line x1="110" y1="150" x2="290" y2="150" class="mx"/><rect x="110" y="60" width="90" height="90" class="eq"/><circle cx="155" cy="105" r="6" class="pt"/><circle cx="245" cy="105" r="4" class="pd"/><circle cx="155" cy="195" r="4" class="pd"/><circle cx="245" cy="195" r="4" class="pd"/><path d="M245 195 C 245 150, 200 105, 162 105" class="arc"/><text x="110" y="48" class="lb">WEST</text><text x="290" y="48" class="lb" text-anchor="end">EAST</text></svg><span class="no">II</span></div>
+      <div class="txt">
+        <span class="eyebrow">Peace and security</span>
+        <h3>France as a leader for peace in Ukraine</h3>
+        <p>A strategy for ending the war in Ukraine and securing a sustainable peace, and a stable relationship between East and West, with France playing a leading diplomatic role.</p>
+        <p>Drawing on game theory, it argues that any imbalanced position invites a reaction that leaves both sides worse off, and sets out the conditions for a balanced and lasting settlement.</p>
+        <ul class="themes"><li>Diplomacy</li><li>Game theory</li><li>European security</li><li>Lasting stability</li></ul>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="sec focus" id="focus"><div class="w">
+  <div class="shead"><div class="num"><b>04</b><span>Focus</span></div><div><h2>Areas of focus</h2><p>We work where long-term strategy matters most, for governments, institutions and investors.</p></div></div>
+  <ul class="areas">
+    <li><svg class="ic" viewBox="0 0 34 34"><circle cx="17" cy="17" r="15"/><path d="M2 17h30M17 2c5 4 7 9 7 15s-2 11-7 15c-5-4-7-9-7-15s2-11 7-15z"/></svg><h3>Sustainable development</h3><p>National and sector strategies aligned with the Sustainable Development Goals.</p></li>
+    <li><svg class="ic" viewBox="0 0 34 34"><path d="M3 30h28M7 30V20M14 30V14M21 30V18M28 30V8"/><path d="M5 14l8-7 7 5 10-9"/></svg><h3>ESG and impact investment</h3><p>Investment strategies grounded in environmental, social and governance criteria.</p></li>
+    <li><svg class="ic" viewBox="0 0 34 34"><path d="M4 30h26M6 26h22M8 26V13M14 26V13M20 26V13M26 26V13M4 11L17 4l13 7z"/></svg><h3>Public policy</h3><p>Evidence-based options for governments and institutions on long-term prosperity.</p></li>
+    <li><svg class="ic" viewBox="0 0 34 34"><circle cx="12" cy="17" r="9"/><circle cx="22" cy="17" r="9"/></svg><h3>Peace and stability</h3><p>Strategic analysis of the conditions for durable peace and cooperation.</p></li>
+  </ul>
+</div></section>
+
+<section class="contact" id="contact"><div class="w">
+  <div class="grid">
+    <div>
+      <span class="eyebrow">Contact</span>
+      <h2>Let us reason <em>together</em></h2>
+      <p class="lede">For enquiries, partnerships and speaking requests, write to us. We will reply promptly.</p>
+      <a class="btn solid" href="mailto:contact@cartesius.fr">Email us <svg viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+    </div>
+    <div class="addr">
+      <div><b>Email</b><a href="mailto:contact@cartesius.fr">contact@cartesius.fr</a></div>
+      <div><b>Paris</b><span>34 avenue des Champs-&Eacute;lys&eacute;es<br>75008 Paris, France</span></div>
+      <div><b>Abu Dhabi</b><span>United Arab Emirates</span></div>
+      <div><b>LinkedIn</b><a href="https://www.linkedin.com/company/cartesius/" target="_blank" rel="noopener">Follow Cartesius</a></div>
+    </div>
+  </div>
+  <footer class="foot">
+    <a class="brand" href="#top" aria-label="Cartesius, back to top"><span class="mk"><img src="logo.png" alt=""></span><span class="wm">CARTESIUS</span></a>
+    <nav><a href="#about">About</a><a href="#approach">Approach</a><a href="#work">Our work</a><a href="#focus">Focus</a></nav>
+    <span>&copy; Cartesius, non-profit association.</span>
+  </footer>
+</div></section>
+</div>
+
+</body></html>
